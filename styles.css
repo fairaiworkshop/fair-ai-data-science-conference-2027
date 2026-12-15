@@ -708,4 +708,73 @@
     .publisher-logos .ccis-logo {
         width: 52px;
     }
+
+/* ==========================================
+   ABOUT / CFP HEADER - PUBLISHER LOGOS
+========================================== */
+
+.cfp-nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.publisher-logos {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    margin-left: auto;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 10;
+}
+
+.publisher-logos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.publisher-logos img {
+    display: block;
+    height: auto;
+    object-fit: contain;
+}
+
+.publisher-logos .springer-logo {
+    width: 125px;
+    max-height: 42px;
+}
+
+.publisher-logos .ccis-logo {
+    width: 62px;
+    max-height: 48px;
+}
+
+/* Responsive header */
+@media (max-width: 1200px) {
+    .cfp-nav-wrap {
+        flex-wrap: wrap;
+    }
+
+    .publisher-logos {
+        width: 100%;
+        justify-content: flex-end;
+        padding-bottom: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .publisher-logos .springer-logo {
+        width: 105px;
+    }
+
+    .publisher-logos .ccis-logo {
+        width: 52px;
+    }
+}
+
+  
 }
