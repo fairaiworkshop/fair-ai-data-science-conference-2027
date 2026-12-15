@@ -711,3 +711,90 @@
 }
 
 
+
+/* ==========================================
+   FIX: PUBLISHER LOGOS IN CFP HEADER
+========================================== */
+
+.main-nav-row {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 14px;
+    width: 100%;
+}
+
+.main-nav-row > .brand {
+    flex: 0 0 auto;
+}
+
+.main-nav-row > .main-nav {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.publisher-logos {
+    display: flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    margin-left: auto;
+    position: relative;
+    z-index: 100;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.publisher-logos a {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.publisher-logos img {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    object-fit: contain;
+    height: auto;
+    max-height: 48px;
+}
+
+.publisher-logos .springer-logo {
+    width: 135px;
+}
+
+.publisher-logos .ccis-logo {
+    width: 65px;
+}
+
+/* Give the publisher logos their own right-aligned row
+   when the header becomes too narrow */
+@media (max-width: 1200px) {
+    .main-nav-row {
+        flex-wrap: wrap;
+    }
+
+    .publisher-logos {
+        flex-basis: 100%;
+        justify-content: flex-end;
+        margin-left: 0;
+        padding-bottom: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .publisher-logos .springer-logo {
+        width: 110px;
+    }
+
+    .publisher-logos .ccis-logo {
+        width: 55px;
+    }
+}
+
+
+
