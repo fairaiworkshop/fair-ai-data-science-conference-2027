@@ -35,7 +35,7 @@ window.SITE_CONTENT = {
   ],
   news: [
     { tag: "Conference", title: "International Conference on Fair and Explainable AI and Data Science", detail: "11–15 January 2027 · IIT Roorkee" },
-    { tag: "Registration", title: "Conference Short-Term Certificate Course-registration Extended Deadline", detail: "November 30, 2026" },
+    { tag: "Registration", title: "Conference Short-Term Certificate Course-registration Extended Deadline", detail: "December 31, 2026" },
     { tag: "Call for Papers", title: "Paper Submission Extended Deadline", detail: "November 20, 2026" },
     { tag: "Paper Development Workshop", title: "Paper acceptance", detail: "December 15, 2026" },
     { tag: "Short-Term Course", title: "25-Hour certificate course for UG/PG students, Ph.D. scholars, faculty and industry professionals", detail: "Fair and Explainable AI for Graph Data Mining" },
