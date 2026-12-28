@@ -71,7 +71,7 @@ window.SITE_CONTENT = {
     { image: "assets/ppt/abhijnan-chakraborty.jpg", initials: "AC", name: "Dr. Abhijnan Chakraborty", role: "Indian Expert · IIT Kharagpur", place: "India" }
   ],
   registration: {
-    deadline: "Conference Registration: This registration deadline applies only to participants enrolling in the 25-Hour Short-Term Certificate Course - Extended Deadline - December 28, 2026",
+    deadline: "Conference Registration: This registration deadline applies only to participants enrolling in the 25-Hour Short-Term Certificate Course - Extended Deadline - December 31, 2026 for offline registrations(Online registrations continue till January 4, 2027)",
     who: "UG/PG Students, Ph.D. Scholars, Faculty, and Industry Professionals",
     fees: [
         "Offline Participants With Campus Accommodation (Double Sharing): ₹8,500",
